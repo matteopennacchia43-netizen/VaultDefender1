@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VaultDefender.App/VaultDefender.App.csproj" />
+    <Project Path="src/VaultDefender.Service/VaultDefender.Service.csproj" />
+    <Project Path="src/VaultDefender.Shared/VaultDefender.Shared.csproj" />
+  </Folder>
+</Solution>
