@@ -1,0 +1,24 @@
+{
+  "vaults": [
+    {
+      "id": "VAULT-001",
+      "path": "C:\\Vault",
+      "protectDelete": true,
+      "protectWrite": true,
+      "protectRename": true,
+      "protectOverwrite": true,
+      "allowRead": true,
+      "enabled": true
+    },
+    {
+      "id": "VAULT-002",
+      "path": "C:\\SafeKernelLab\\Protected",
+      "protectDelete": true,
+      "protectWrite": true,
+      "protectRename": true,
+      "protectOverwrite": true,
+      "allowRead": true,
+      "enabled": true
+    }
+  ]
+}

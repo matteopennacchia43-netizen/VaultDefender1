@@ -1,0 +1,2 @@
+; Placeholder INF for VaultDefenderDriver.
+; Real driver packaging requires WDK, signing, and a proper minifilter INF.

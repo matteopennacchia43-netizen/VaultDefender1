@@ -1,0 +1,18 @@
+{
+  "trustedProcesses": [
+    {
+      "name": "VaultDefender.App.exe",
+      "path": "C:\\Program Files\\VaultDefender\\VaultDefender.App.exe",
+      "sha256": "",
+      "canWrite": true,
+      "canDelete": true
+    },
+    {
+      "name": "explorer.exe",
+      "path": "C:\\Windows\\explorer.exe",
+      "sha256": "",
+      "canWrite": false,
+      "canDelete": false
+    }
+  ]
+}

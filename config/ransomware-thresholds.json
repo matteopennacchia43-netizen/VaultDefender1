@@ -1,0 +1,10 @@
+{
+  "monitoring": {
+    "enabled": true,
+    "maxWritesPerMinute": 60,
+    "maxRenamesPerMinute": 20,
+    "maxDeletesPerMinute": 10,
+    "maxExtensionChangesPerMinute": 10,
+    "blockProcessOnTrigger": true
+  }
+}
